@@ -1,0 +1,46 @@
+{
+  "destinos": [
+    {
+      "id": 1,
+      "nombre": "Cancún",
+      "pais": "México",
+      "descripcion": "Playas de arena blanca y mar turquesa en el Caribe mexicano.",
+      "actividades": ["Snorkel en arrecifes", "Ruinas de Chichén Itzá", "Isla Mujeres", "Cenotes"]
+    },
+    {
+      "id": 2,
+      "nombre": "París",
+      "pais": "Francia",
+      "descripcion": "La ciudad de la luz, famosa por su arte, gastronomía y arquitectura.",
+      "actividades": ["Torre Eiffel", "Museo del Louvre", "Paseo en el Sena", "Montmartre"]
+    },
+    {
+      "id": 3,
+      "nombre": "Tokio",
+      "pais": "Japón",
+      "descripcion": "Una metrópolis que mezcla tradición milenaria con tecnología de vanguardia.",
+      "actividades": ["Templo Senso-ji", "Cruce de Shibuya", "Mercado de Tsukiji", "Monte Fuji"]
+    },
+    {
+      "id": 4,
+      "nombre": "Roma",
+      "pais": "Italia",
+      "descripcion": "Historia viva en cada esquina, del Imperio Romano al Renacimiento.",
+      "actividades": ["Coliseo Romano", "Fontana di Trevi", "Ciudad del Vaticano", "Foro Romano"]
+    },
+    {
+      "id": 5,
+      "nombre": "Cusco",
+      "pais": "Perú",
+      "descripcion": "Antigua capital del Imperio Inca y puerta de entrada a Machu Picchu.",
+      "actividades": ["Machu Picchu", "Valle Sagrado", "Camino Inca", "Montaña de 7 Colores"]
+    },
+    {
+      "id": 6,
+      "nombre": "Torres del Paine",
+      "pais": "Chile",
+      "descripcion": "Glaciares, lagos y montañas en el corazón de la Patagonia chilena.",
+      "actividades": ["Trekking circuito W", "Glaciar Grey", "Navegación por lagos", "Avistamiento de fauna"]
+    }
+  ]
+}
