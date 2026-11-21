@@ -1,16 +1,57 @@
-# React + Vite
+# Agencia de Viajes — PFY2202
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web de una agencia de viajes desarrollada con React, React Router, una API REST mock (json-server) y una API GraphQL mock (GraphQL Yoga).
 
-Currently, two official plugins are available:
+**Autora:** Emilia Acevedo
+**Ramo:** Desarrollo Frontend II (PFY2202)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Funcionalidades
 
-## React Compiler
+- Listado de destinos con país y actividades populares (API REST).
+- Consulta de vuelos y hoteles por destino, con precios, fechas y disponibilidad (API GraphQL).
+- Selección de vuelo y hotel con resumen y total estimado del viaje.
+- Filtro para mostrar solo opciones disponibles.
+- Navegación con React Router.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Requisitos
 
-## Expanding the ESLint configuration
+- Node.js 20 o superior
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Instalación y ejecución
+
+1. Instalar dependencias:
+
+```bash
+npm install
+```
+
+2. Abrir **tres terminales** en la carpeta del proyecto y ejecutar, una en cada una:
+
+```bash
+npm run api:rest
+```
+
+```bash
+npm run api:graphql
+```
+
+```bash
+npm run dev
+```
+
+3. Abrir `http://localhost:5173` en el navegador.
+
+## Servicios mock
+
+| Servicio | URL | Descripción |
+|---|---|---|
+| API REST | http://localhost:3001/destinos | Destinos disponibles |
+| API GraphQL | http://localhost:4000/graphql | Vuelos y hoteles por destino |
+
+## Rutas de la aplicación
+
+| Ruta | Página |
+|---|---|
+| `/` | Inicio |
+| `/destinos` | Listado de destinos |
+| `/destinos/:id` | Detalle del destino con vuelos y hoteles |
