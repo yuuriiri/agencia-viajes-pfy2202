@@ -9,6 +9,8 @@
     "lint": "eslint .",
     "test": "jest",
     "test:coverage": "jest --coverage",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
     "preview": "vite preview",
     "api:rest": "json-server --watch mock/db.json --port 3001",
     "api:graphql": "node mock/graphql-server.js"
@@ -30,6 +32,7 @@
     "@types/react-dom": "^19.3.0",
     "@vitejs/plugin-react": "^6.1.2",
     "babel-jest": "^30.5.2",
+    "cypress": "^16.5.0",
     "eslint": "^10.14.0",
     "eslint-plugin-react-hooks": "^7.1.1",
     "eslint-plugin-react-refresh": "^0.5.7",

@@ -55,3 +55,12 @@ npm run dev
 | `/` | Inicio |
 | `/destinos` | Listado de destinos |
 | `/destinos/:id` | Detalle del destino con vuelos y hoteles |
+
+## Pruebas
+
+```bash
+npm run lint             # ESLint
+npm run test:coverage    # Jest + React Testing Library + MSW (cobertura mínima 60%)
+npm run dev              # levantar la app (terminal aparte)
+npm run cypress:run      # pruebas E2E con Cypress
+```

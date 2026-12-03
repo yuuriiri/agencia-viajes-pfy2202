@@ -6,8 +6,7 @@ import VueloCard from "../components/VueloCard";
 import HotelCard from "../components/HotelCard";
 import ResumenViaje from "../components/ResumenViaje";
 
-function DestinoDetalle() {
-  const { id } = useParams();
+function DetalleContenido({ id }) {
   const [destino, setDestino] = useState(null);
   const [vuelos, setVuelos] = useState([]);
   const [hoteles, setHoteles] = useState([]);
@@ -18,11 +17,6 @@ function DestinoDetalle() {
   const [hotelSeleccionado, setHotelSeleccionado] = useState(null);
 
   useEffect(() => {
-    setCargando(true);
-    setError(null);
-    setVueloSeleccionado(null);
-    setHotelSeleccionado(null);
-
     Promise.all([obtenerDestino(id), obtenerVuelosYHoteles(id)])
       .then(([datosDestino, datosViajes]) => {
         setDestino(datosDestino);
@@ -113,6 +107,13 @@ function DestinoDetalle() {
       />
     </section>
   );
+}
+
+function DestinoDetalle() {
+  const { id } = useParams();
+  // key={id}: al cambiar de destino, el componente se vuelve a montar
+  // y todo el estado se reinicia sin necesidad de setState en el efecto.
+  return <DetalleContenido key={id} id={id} />;
 }
 
 export default DestinoDetalle;

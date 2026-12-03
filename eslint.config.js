@@ -31,4 +31,10 @@ export default defineConfig([
     files: ['*.cjs'],
     languageOptions: { globals: globals.node },
   },
+  {
+    files: ['cypress/**/*.js'],
+    languageOptions: {
+      globals: { ...globals.browser, ...globals.mocha, cy: 'readonly', Cypress: 'readonly' },
+    },
+  },
 ])
